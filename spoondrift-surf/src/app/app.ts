@@ -1,13 +1,14 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { HeaderStandard } from './components/header-standard/header-standard';
+import { Home } from './pages/home/home';
 
 @Component({
-  imports: [RouterOutlet, HeaderStandard],
+  imports: [RouterOutlet, Home],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
 export class App {
   protected readonly title = signal('spoondrift-surf');
+  page_component = `<app-home></app-home>`;
 }
