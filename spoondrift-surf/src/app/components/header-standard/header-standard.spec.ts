@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { MyComponent } from './my-component';
+import { HeaderStandard } from './header-standard';
 
-describe('MyComponent', () => {
-  let component: MyComponent;
-  let fixture: ComponentFixture<MyComponent>;
+describe('HeaderStandard', () => {
+  let component: HeaderStandard;
+  let fixture: ComponentFixture<HeaderStandard>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [MyComponent],
+      imports: [HeaderStandard],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(MyComponent);
+    fixture = TestBed.createComponent(HeaderStandard);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
