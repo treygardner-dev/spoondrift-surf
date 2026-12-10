@@ -2,16 +2,17 @@
     <div class="left">
         <!--company logo & homepage link-->
         <!--"link" to home page (home view component layout)-->
-        <button (click)="return_home()"><img src="favicon.ico" alt="spoondrift logo"></button>
+        <a routerLink=""><img src="favicon.ico" alt="spoondrift logo"></a>
     </div>
      <div class="center">
-        <h1>welcome to {{title}}</h1>
+        <h1>welcome to spoondrift</h1>
     </div>
       <div class="right">
         <!--navigation bar-->
         <nav>
-            <a></a>
-            <a></a>
+            @if (activated_route.outlet != "/about") {
+                <a routerLink="/about">About Us</a>
+            }
         </nav>
     </div>
 </div>
