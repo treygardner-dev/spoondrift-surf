@@ -1,0 +1,59 @@
+/*
+ * styles for the homepage and all standard resuable elements (headers and footers)
+ */
+
+.home {
+}
+
+h1 {
+  font-family: "Story Script", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 4em;
+}
+
+h2 {
+}
+
+b {
+}
+
+button, button:hover {
+  border: 0.5em solid transparent;
+  border-radius: 0;
+  margin: 0.5em;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-left {
+  margin: 0.5em;
+}
+
+.header-center {
+  margin-left: 0.5em;
+}
+
+.header-right {
+  margin: 0.5em;
+}
+
+.header-right a, a:visited, a:hover, a:active {
+  color: inherit;
+  text-decoration: none;
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.5em;
+}
+
+.center-scroll-container, .project-feature-garden, .project-feature-surge, .project-feature-surf {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+}
+
